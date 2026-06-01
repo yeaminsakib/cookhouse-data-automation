@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>BEXIMCO | Dashboard</title>
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+    <link href="/Content/css?v=9RGTG4fHA08rEur4aznmPqXRX3edOmmkrY7-6mEdsG41" rel="stylesheet"/>
+
+    <link href="/Content/datepicker?v=9YMnyd6rL03VO9DxTqZfzYJj_u5xtwXYVEmtv83lbk01" rel="stylesheet"/>
+
+    <link href="/Content/sweetalert?v=PajfYxB2JK42-baGZtoIi-DepEgODJowTH63gBGmLik1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+    <link href="/Content/plugins/daterangepicker/daterangepicker.css" rel="stylesheet" />
+    <script src="/Content/plugins/daterangepicker/daterangepicker.js"></script>
+    <script src="/Content/plugins/daterangepicker/moment.min.js"></script>
+
+    <style>
+        #status {
+            font-size: 11px;
+            margin: 10px;
+        }
+
+        .availablecss {
+            background-color: #CEFFCE;
+            border: 1px solid green;
+        }
+
+        .notavailablecss {
+            background-color: #FFD9D9;
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body class="hold-transition skin-blue sidebar-mini">
+    <div class="wrapper">
+        <header class="main-header">
+            <!-- Logo -->
+            <a href="/Home/Index" class="logo">
+                <!-- mini logo for sidebar mini 50x50 pixels -->
+                <span class="logo-mini"><b>B</b>EX</span>
+                <!-- logo for regular state and mobile devices -->
+                <span class="logo-lg"><b>BEXIMCO</b></span>
+            </a>
+            <!-- Header Navbar: style can be found in header.less -->
+            <nav class="navbar navbar-static-top">
+                <!-- Sidebar toggle button-->
+                <a href="#" class="sidebar-toggle" data-toggle="offcanvas" role="button">
+                    <span class="sr-only">Toggle navigation</span>
+                </a>
+                <div class="navbar-custom-menu">
+                    <ul class="nav navbar-nav">
+                        <!-- Messages: style can be found in dropdown.less-->
+                        <!-- Notifications: style can be found in dropdown.less -->
+                        <!-- Tasks: style can be found in dropdown.less -->
+                        <!-- User Account: style can be found in dropdown.less -->
+                        <li class="dropdown user user-menu">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <img src="/UploadFile/101745.Jpg" class="img-circle" alt="User Image" style="height: 25px; width: 25px; border-radius: 50%">
+                                <span class="hidden-xs">Md. Yeamin Islam Sakib</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <!-- User image -->
+                                <li class="user-header">
+                                    <img src="/UploadFile/101745.Jpg" class="img-circle" alt="User Image">
+                                    <p>
+                                        Admin
+                                    </p>
+                                </li>
+                                <!-- Menu Body -->
+                                <!-- Menu Body End -->
+                                <!-- Menu Footer-->
+                                <li class="user-footer">
+                                    <div class="pull-left">
+
+                                    </div>
+                                    <div class="pull-right">
+                                        <a href="/Login/Logout" class="btn btn-default btn-flat">Sign out</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <!-- Control Sidebar Toggle Button -->
+                        <li>
+                            <a href="#" data-toggle="control-sidebar"><i class="fa fa-gears"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <!-- Left side column. contains the logo and sidebar --------------------------------------------------------------------------------->
+        <aside class="main-sidebar">
+            <!-- sidebar: style can be found in sidebar.less -->
+            <section class="sidebar">
+                <!-- Sidebar user panel -->
+                <div class="user-panel">
+                    <div class="pull-left image">
+                        <img src="/UploadFile/101745.Jpg" class="img-circle" alt="User Image" style="height: 40px; width: 40px; border-radius: 50%">
+                    </div>
+                    <div class="pull-left info">
+                        <p>Md. Yeamin Islam Sakib</p>
+                        <a href="#"><i class="fa fa-circle text-success"></i> Online</a>
+                    </div>
+                </div>
+                <!-- sidebar menu: : style can be found in sidebar.less -->
+                <ul class="sidebar-menu" data-widget="tree">
+                    <li class="header">MAIN NAVIGATION</li>
+                    <li class="active">
+                        <a href="/Home/Index">
+                            <i class="fa fa-dashboard"></i> <span>Dashboard</span>
+                        </a>
+                    </li>
+
+
+                        <li class="treeview">
+                            <a href="#">
+                                <i class="fa fa-th"></i>
+                                <span>Application Settings</span>
+                                <span class="pull-right-container">
+                                    <i class="fa fa-angle-left pull-right"></i>
+                                </span>
+                            </a>
+                            <ul class="treeview-menu">
+                                <li><a href="/Division/Save"><i class="fa fa-circle-o"></i> Division</a></li>
+                                <li><a href="/Department/Save"><i class="fa fa-circle-o"></i> Department</a></li>
+                                <li><a href="/Designation/Save"><i class="fa fa-circle-o"></i>Designation</a></li>
+                                <li><a href="/Section/AddSection"><i class="fa fa-circle-o"></i>Section</a></li>
+                                <li><a href="/Employee/Save"><i class="fa fa-circle-o"></i>Employee</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="treeview">
+                            <a href="#">
+                                <i class="fa fa-cutlery"></i>
+                                <span>Cafeteria</span>
+                                <span class="pull-right-container">
+                                    <i class="fa fa-angle-left pull-right"></i>
+                                </span>
+                            </a>
+                            <ul class="treeview-menu">
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Item</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/FoodItemCost/Save"><i class="fa fa-circle-o"></i> Add Food Item</a></li>
+                                        <li><a href="/FoodTimeFrame/Save"><i class="fa fa-circle-o"></i> Time Frame </a></li>
+                                    </ul>
+                                </li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Transaction</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/EmployeeCafeteriaTransaction/Save"><i class="fa fa-circle-o"></i> Employee Transaction</a></li>
+                                        <li><a href="/DepartmentCafeteriaTransaction/Save"><i class="fa fa-circle-o"></i> Department Transaction</a></li>
+                                    </ul>
+                                </li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Cost Calculation</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/DailyBazar/SaveBazar"><i class="fa fa-circle-o"></i>Bazar</a></li>
+                                        <li><a href="/DailyBazar/AddUnitRate"><i class="fa fa-circle-o"></i>Update Rate</a></li>
+                                    </ul>
+                                </li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Report</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/ViewEmployeeTransaction/TransactionView"><i class="fa fa-circle-o"></i> Employee Report</a></li>
+                                        <li><a href="/ViewDepartmentTransaction/DeptTransactionView"><i class="fa fa-circle-o"></i> Department Report</a></li>
+                                        <li><a href="/ViewItemWiseReport/ItemWiseReport"><i class="fa fa-circle-o"></i> Item Wise Report </a></li>
+                                        <li><a href="/SectionWiseReport/SectioReport"><i class="fa fa-circle-o"></i> Section Wise Report</a></li>
+                                        <li><a href="/DivisionWiseReport/GetDivisionReport"><i class="fa fa-circle-o"></i> Division Wise Report</a></li>
+                                        <li><a href="/DepartmentWiseReport/GetDepartmentWiseReport"><i class="fa fa-circle-o"></i> Department Summary Report</a></li>
+                                        <li><a href="/SectionWiseReport/GetSectionSummerReport"><i class="fa fa-circle-o"></i> Section Summary Report</a></li>
+
+
+                                    </ul>
+                                </li>
+
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Service Requisition</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/SendOrderAndCheckNeed/SendOrder"><i class="fa fa-circle-o"></i> Send Requisition </a></li>
+                                        <li><a href="/SendOrderAndCheckNeed/CheckNeed"><i class="fa fa-circle-o"></i> Confirm Requisition </a></li>
+                                        <li><a href="/CheckStatus/GetMealSchedul"><i class="fa fa-circle-o"></i> Meal Schedule </a></li>
+                                    </ul>
+                                </li>
+
+
+
+
+                                <li><a href="/Test/Test"><i class="fa fa-circle-o"></i> Employee Monitoring </a></li>
+
+                                <li><a href="/TextFile/ReadFile"><i class="fa fa-circle-o"></i> Export Text File </a></li>
+
+                                <li><a href="/SendOrderAndCheckNeed/TodaysNeed"><i class="fa fa-circle-o"></i> Today's Need </a></li>
+                                <li><a href="/SendOrderAndCheckNeed/DivisionWiseTodaysNeed"><i class="fa fa-circle-o"></i>Division wise Today's Need </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="treeview">
+                            <a href="#">
+                                <i class="fa fa-th"></i>
+                                <span>Inventory</span>
+                                <span class="pull-right-container">
+                                    <i class="fa fa-angle-left pull-right"></i>
+                                </span>
+                            </a>
+                            <ul class="treeview-menu">
+                                <li><a href="/InCategory/SaveCategory"><i class="fa fa-circle-o"></i> Add Category</a></li>
+                                <li><a href="/InVendor/AddVendor"><i class="fa fa-circle-o"></i> Add Vendor</a></li>
+                                <li><a href="/InItem/SaveItem"><i class="fa fa-circle-o"></i> Add Item</a></li>
+                                <li><a href="/InItem/AddItemDescription"><i class="fa fa-circle-o"></i> Add Item Description</a></li>
+                                <li><a href="/InItem/AddItemSerialNumber"><i class="fa fa-circle-o"></i> Add Item Serial No.</a></li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Purchase Order</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/InPurchaseOrder/CreatePurchaseOrder"><i class="fa fa-circle-o"></i>Create Purchase Order</a></li>
+                                        <li><a href="/InPurchaseOrderList/OrderList"><i class="fa fa-circle-o"></i>Purchase Order List</a></li>
+                                        <li><a href="/InPurchaseOrderList/GetAllOrderList"><i class="fa fa-circle-o"></i>All Purchase Order</a></li>
+                                        <li><a href="/InPurchaseOrderList/GetOriginalOrderList"><i class="fa fa-circle-o"></i> Original Purchase Order List</a></li>
+
+                                    </ul>
+                                </li>
+
+                                <li><a href="/ItemIssueReturn/Issue"><i class="fa fa-circle-o"></i>Item issue/Return</a></li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Maintenance</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/InMaintenance/Repair"><i class="fa fa-circle-o"></i>Repair</a></li>
+                                        <li><a href="/InMaintenance/DamageLost"><i class="fa fa-circle-o"></i>Damage</a></li>
+                                        <li><a href="/InMaintenance/Lost"><i class="fa fa-circle-o"></i>Lost</a></li>
+                                        <li><a href="/InMaintenance/Sale"><i class="fa fa-circle-o"></i>Sale</a></li>
+                                    </ul>
+                                </li>
+
+
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Report</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/InReport/PresentStock"><i class="fa fa-circle-o"></i> Present Stock Report</a></li>
+                                        <li><a href="/InReport/DateWiseStockReport"><i class="fa fa-circle-o"></i> Date Wise Stock Report</a></li>
+                                        <li><a href="/InReport/ItemWiseStockReport"><i class="fa fa-circle-o"></i> Item Wise Stock Report </a></li>
+                                        <li><a href="/InReport/DepartMentWiseStockReport"><i class="fa fa-circle-o"></i> Department Wise Stock Report</a></li>
+
+
+                                    </ul>
+                                </li>
+
+                            </ul>
+                        </li>
+                        <li class="treeview">
+                            <a href="#">
+                                <i class="fa fa-th"></i>
+                                <span>Visitor</span>
+                                <span class="pull-right-container">
+                                    <i class="fa fa-angle-left pull-right"></i>
+                                </span>
+                            </a>
+                            <ul class="treeview-menu">
+                                <li><a href="/VCardEntry/NewCardEntry"><i class="fa fa-circle-o"></i> Card Entry</a></li>
+                                <li><a href="/VNewVisitorEntry/NewVisitorEntry"><i class="fa fa-circle-o"></i> New Visitor Entryr</a></li>
+                                <li><a href="/VVisitorType/SaveNewVisitorType"><i class="fa fa-circle-o"></i> Visitor Type</a></li>
+                                <li><a href="/VGuestsRequisition/SendGuestsRequisition"><i class="fa fa-circle-o"></i> Guests Requisition</a></li>
+                                <li class="treeview">
+                                    <a href="#">
+                                        <i class="fa fa-th"></i>
+                                        <span>Report</span>
+                                        <span class="pull-right-container">
+                                            <i class="fa fa-angle-left pull-right"></i>
+                                        </span>
+                                    </a>
+                                    <ul class="treeview-menu">
+                                        <li><a href="/VCardStatusReport/CardStatusReport"><i class="fa fa-circle-o"></i>Card Status Report</a></li>
+                                        <li><a href="/VNotReturnedCardReport/NotReturnedCardReport"><i class="fa fa-circle-o"></i>Not Returned Card Report</a></li>
+
+                                    </ul>
+                                </li>
+
+                            </ul>
+                        </li>
+                                                                        <li class="treeview">
+            <a href="#">
+                <i class="fa fa-user-secret"></i> <span>Administrative Panel</span>
+                <span class="pull-right-container">
+                    <i class="fa fa-angle-left pull-right"></i>
+                </span>
+            </a>
+
+            <ul class="treeview-menu">
+                <li><a href="/"><i class="fa fa-circle-o"></i> Role </a></li>
+                <li><a href="/Login/RoleAssign"><i class="fa fa-circle-o"></i> Role Assign </a></li>
+                <li><a href="/Userinformation/ViewUserinformation"><i class="fa fa-circle-o"></i> User information </a></li>
+            </ul>
+
+        </li>
+                </ul>
+            </section>
+            <!-- /.sidebar -->
+        </aside>
+
+            
+
+
+
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/v/dt/dt-1.10.18/datatables.min.css" />
+<link rel="stylesheet" type="text/css" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.19/css/dataTables.jqueryui.min.css" />
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/buttons/1.5.2/css/buttons.jqueryui.min.css" />
+<link href="/Content/plugins/StyleSheet1.css" rel="stylesheet" />
+
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <section class="content-header">
+        <h1>
+            Employee Food Transaction
+            <small>Employee Food Transaction</small>
+        </h1>
+    </section>
+    <!-----------------------------------------------------------------------------------Common &  Menu Section------------------------------------------------------------------------------->
+    <!-- Main content -->
+    <section class="content">
+        <div class="row">
+            <!-- right column -->
+            <div class="col-md-12">
+                <div class="box-size box-danger">
+                    <div class="box-header with-border">
+                        <h3 class="box-title" style="color:white">Employee Food Transaction</h3>
+                        <h3 class="box-title pull-right"> <input type="button" id="addbutton" name="addbutton" value="Add +" class="btn btn-success" /></h3>
+
+                    </div>
+                    <form class="form-horizontal" method="POST" id="myForm" hidden="myForm">
+                        <div class="box-body">
+                            <div class="form-group">
+                                <label for="EmpId" class="col-sm-2 control-label">Employee</label>
+                                <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="EmpId" name="EmpId" placeholder="Employee Name">
+
+                                </div>
+                            </div><!-- /.form-group -->
+                            <div class="form-group">
+                                <label for="FoodItemCostId" class="col-sm-2 control-label">Food Item</label>
+                                <div class="col-sm-8">
+                                    <select class="form-control select2" id="FoodItemCostId" name="FoodItemCostId" style="width: 100%;">
+                                        <option disabled selected>Select One</option>
+                                    </select>
+                                </div>
+                            </div><!-- /.form-group -->
+                            <div class="form-group">
+                    <label for="ItemQuantity" class="col-sm-2 control-label">Item Quantity</label>
+                    <div class="col-sm-8">
+                        <input type="text" class="form-control" id="ItemQuantity" name="ItemQuantity">
+                    </div>
+                </div>
+
+                            
+                            <div class="form-group">
+                                <label for="CheckDate" class="col-sm-2 control-label">Check Date</label>
+                                <div class="col-sm-8">
+                                    <input type="date" class="form-control" id="CheckDate" name="CheckDate">
+                                </div>
+                            </div>
+                            <div class="col-sm-2"></div>
+                            <div class="col-sm-offset-2">
+
+                                    <div class="col-sm-offset-2 callout callout-success">
+                                        <label type="text" id="Message">Employee Cafeteria Transaction Saved Successfully</label>
+                                    </div>
+                            </div>
+                        </div><!-- /.box-body -->
+                        <div class="box-footer">
+                            <button type="button" class="btn btn-default" onclick="Clear();">Cancel</button>
+                            <input type="submit" value="Save" class="btn btn-info pull-right" />
+                        </div><!-- /.box-footer -->
+                    </form>
+                    <!-- /.box-body -->
+
+                </div><!-- /.box -->
+            </div>
+            <!-- /.col -->
+        </div><!-- /.row -->
+    
+        
+        <!-- Data Table-------------------------------------------------------------------------------------------------------------------------------------------- -->
+        <div class="row">
+            <div class="col-md-12">
+                <div class="box-size">
+                    <div class="box-header">
+                        <h3 class="box-title" style="color: white">Employee Food Transaction</h3> 
+                        
+                        <form>
+                            <p class="pull-right">
+                                <input type="date" id="date" required="date" />
+                                <input type="button" value="Show" id="btn" />
+                            </p>
+                        </form>
+                    </div>
+                    <!-- /.box-header -->
+                    <div class="box-body">
+                        <table id="myTable" class="table table-bordered table-striped" style="text-align: center">
+                            <thead>
+                                <tr>
+                                    <th style="text-align: center">Employee Name</th>
+                                    <th style="text-align: center">PIN</th>
+                                    <th style="text-align: center">Division</th>
+                                    <th style="text-align: center">Department</th>
+                                    <th style="text-align: center">Section</th>
+                                    <th style="text-align: center">Date</th> 
+                                    <th style="text-align: center">Time</th>
+                                    <th style="text-align: center">Item</th>
+                                    <th style="text-align: center">Operation</th>
+
+                                </tr>
+                            </thead>
+                        </table>
+                    </div>
+                    <!-- /.box-body -->
+                </div>
+                <!-- /.box -->
+            </div>
+        </div>
+    </section><!-- /.content -->
+</div><!-- /.content-wrapper -->
+
+
+
+
+            <footer class="main-footer">
+                <div class="pull-right hidden-xs">
+                    <b>Version</b> 2.4.0
+                </div>
+                <strong>Copyright &copy; 2017-2018 <a href="http://mtelbd.com">w3softinfo</a>.</strong> All rights
+                reserved.
+            </footer>
+            <!-- Control Sidebar -->
+            <aside class="control-sidebar control-sidebar-dark">
+                <!-- Create the tabs -->
+                <ul class="nav nav-tabs nav-justified control-sidebar-tabs">
+                    <li><a href="#control-sidebar-home-tab" data-toggle="tab"><i class="fa fa-home"></i></a></li>
+                    <li><a href="#control-sidebar-settings-tab" data-toggle="tab"><i class="fa fa-gears"></i></a></li>
+                </ul>
+                <!-- Tab panes -->
+                <div class="tab-content">
+                    <!-- Home tab content -->
+                    <div class="tab-pane" id="control-sidebar-home-tab">
+                        <h3 class="control-sidebar-heading">Recent Activity</h3>
+                        <ul class="control-sidebar-menu">
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <i class="menu-icon fa fa-birthday-cake bg-red"></i>
+                                    <div class="menu-info">
+                                        <h4 class="control-sidebar-subheading">Langdon's Birthday</h4>
+                                        <p>Will be 23 on April 24th</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <i class="menu-icon fa fa-user bg-yellow"></i>
+                                    <div class="menu-info">
+                                        <h4 class="control-sidebar-subheading">Frodo Updated His Profile</h4>
+                                        <p>New phone +1(800)555-1234</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <i class="menu-icon fa fa-envelope-o bg-light-blue"></i>
+                                    <div class="menu-info">
+                                        <h4 class="control-sidebar-subheading">Nora Joined Mailing List</h4>
+                                        <p>nora@example.com</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <i class="menu-icon fa fa-file-code-o bg-green"></i>
+                                    <div class="menu-info">
+                                        <h4 class="control-sidebar-subheading">Cron Job 254 Executed</h4>
+                                        <p>Execution time 5 seconds</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <!-- /.control-sidebar-menu -->
+                        <h3 class="control-sidebar-heading">Tasks Progress</h3>
+                        <ul class="control-sidebar-menu">
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <h4 class="control-sidebar-subheading">
+                                        Custom Template Design
+                                        <span class="label label-danger pull-right">70%</span>
+                                    </h4>
+                                    <div class="progress progress-xxs">
+                                        <div class="progress-bar progress-bar-danger" style="width: 70%"></div>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <h4 class="control-sidebar-subheading">
+                                        Update Resume
+                                        <span class="label label-success pull-right">95%</span>
+                                    </h4>
+                                    <div class="progress progress-xxs">
+                                        <div class="progress-bar progress-bar-success" style="width: 95%"></div>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <h4 class="control-sidebar-subheading">
+                                        Laravel Integration
+                                        <span class="label label-warning pull-right">50%</span>
+                                    </h4>
+                                    <div class="progress progress-xxs">
+                                        <div class="progress-bar progress-bar-warning" style="width: 50%"></div>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <h4 class="control-sidebar-subheading">
+                                        Back End Framework
+                                        <span class="label label-primary pull-right">68%</span>
+                                    </h4>
+                                    <div class="progress progress-xxs">
+                                        <div class="progress-bar progress-bar-primary" style="width: 68%"></div>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <!-- /.control-sidebar-menu -->
+                    </div>
+                    <!-- /.tab-pane -->
+                    <!-- Stats tab content -->
+                    <div class="tab-pane" id="control-sidebar-stats-tab">Stats Tab Content</div>
+                    <!-- /.tab-pane -->
+                    <!-- Settings tab content -->
+                    <div class="tab-pane" id="control-sidebar-settings-tab">
+                        <form method="post">
+                            <h3 class="control-sidebar-heading">General Settings</h3>
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Report panel usage
+                                    <input type="checkbox" class="pull-right" checked>
+                                </label>
+                                <p>
+                                    Some information about this general settings option
+                                </p>
+                            </div>
+                            <!-- /.form-group -->
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Allow mail redirect
+                                    <input type="checkbox" class="pull-right" checked>
+                                </label>
+                                <p>
+                                    Other sets of options are available
+                                </p>
+                            </div>
+                            <!-- /.form-group -->
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Expose author name in posts
+                                    <input type="checkbox" class="pull-right" checked>
+                                </label>
+                                <p>
+                                    Allow the user to show his name in blog posts
+                                </p>
+                            </div>
+                            <!-- /.form-group -->
+                            <h3 class="control-sidebar-heading">Chat Settings</h3>
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Show me as online
+                                    <input type="checkbox" class="pull-right" checked>
+                                </label>
+                            </div>
+                            <!-- /.form-group -->
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Turn off notifications
+                                    <input type="checkbox" class="pull-right">
+                                </label>
+                            </div>
+                            <!-- /.form-group -->
+                            <div class="form-group">
+                                <label class="control-sidebar-subheading">
+                                    Delete chat history
+                                    <a href="javascript:void(0)" class="text-red pull-right"><i class="fa fa-trash-o"></i></a>
+                                </label>
+                            </div>
+                            <!-- /.form-group -->
+                        </form>
+                    </div>
+                    <!-- /.tab-pane -->
+                </div>
+            </aside>
+            <!-- /.control-sidebar -->
+            <!-- Add the sidebar's background. This div must be placed
+            immediately after the control sidebar -->
+            <div class="control-sidebar-bg"></div>
+        </div>
+
+        <!-- ./wrapper -->
+        <script src="/bundles/jquery?v=UlNWVjpvdIidU6n58OFPa31mrQQ1aGUzRc4LscjP2fQ1"></script>
+
+        <script src="/bundles/bootstrap?v=gveUSu6jyc54PKQ7oXj5VVQBzqVvtpsWWB80us-60-Y1"></script>
+
+        <script src="/bundles/jqueryval?v=WhRmI8vUVF186UwYB1zRP7-DwJzqpKlt0JksOBJvolw1"></script>
+
+        <script src="/bundles/dataTables?v=pGkOX9CiEc_qOAlWvJUNFRN9Hy8Q3x2HfWjr4XvL4u41"></script>
+
+        <script src="/bundles/datepicker?v=bWnrfDGicojQCGq0fI788F3uI0kiBgBdtA_680mC5Ms1"></script>
+
+        <script src="/bundles/sweetalert?v=ZMOC4FpxSbszBSzdHGvkc9O_scCReJoQ_PgxKeHWirk1"></script>
+
+        <script src="/bundles/jqeryvaladditional?v=d4cRTaSr25xWcuWPYoD3A21TkbIePWPehqdMQH7SzTI1"></script>
+
+        
+    <script src="/bundles/jqueryval?v=WhRmI8vUVF186UwYB1zRP7-DwJzqpKlt0JksOBJvolw1"></script>
+
+    <script src="/Content/plugins/InputMask/jquery.inputmask.bundle.min.js"></script>
+    <script src="/JavaScript/JavaScript8.js"></script>
+    <script src="/JavaScript/JavaScript9.js"></script>
+    <script src="/JavaScript/JavaScript10.js"></script>
+    <script src="/JavaScript/JavaScript11.js"></script>
+    <script src="/JavaScript/JavaScript12.js"></script>
+    <script src="/JavaScript/JavaScript1.js"></script>
+    <script src="/JavaScript/JavaScript2.js"></script>
+    <script src="/JavaScript/JavaScript3.js"></script>
+    <script src="/JavaScript/JavaScript4.js"></script>
+    <script src="/JavaScript/JavaScript5.js"></script>
+    <script> 
+        $(document).ready(function () {
+           
+
+            $("#btn").click(function () {
+                $('#myTable').DataTable().destroy();
+                var date = $("#date").val();
+                $.ajax({
+                    url: '/EmployeeCafeteriaTransaction/GetDayTransaction',
+                    dataType: 'json',
+                    method: 'post',
+                    data: { date: date },
+                    success: function (data) {
+                        $('#myTable').dataTable({
+                            destroy: true,
+                            //responsive: true,
+                            data: data,
+                            columns: [
+                            {
+                                'data': 'EmployeeName'
+                            },
+                            {
+                                'data': 'EmpId'
+                            },
+                            {
+                                'data': 'Division'
+                            },
+                            {
+                                'data': 'Department'
+                            },
+                            {
+                                'data': 'Section'
+                            },
+                            {
+                                'data': 'CheckDate'
+                            },
+                            {
+                                'data': 'CheckTime'
+                             },
+                             {
+                                 'data': 'ItemName'
+                             },
+                            {
+                                "targets": [4],
+                                "data": "Id",
+                                "render": function (data, type, full) { return '<a href="/EmployeeCafeteriaTransaction/TransactionDelete/replace" onclick="return confirm(&#39;Are you sure you wish to delete?&#39;);">Delete</a>'.replace("replace", data); }
+                            }
+                            ]
+                        });
+                    }
+                });
+            });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+            $("#EmpId").autocomplete({
+                source: function (request, response) {
+                    $.ajax({
+                        url: '/ViewEmployeeTransaction/AutoSearch',
+                        dataType: "json",
+                        data: { search: $("#EmpId").val() },
+                        success: function (data) {
+                            response($.map(data, function (item) {
+                                return { label: item.Name + "---" + item.Proximity + "---" + item.DivisionName + "---" + item.EmailId + "---" + item.EmpId, value: item.EmpId};
+                            }));
+                        },
+                        error: function (xhr, status, error) {
+                            alert("Error");
+                        }
+                    });
+                }
+            });
+        });
+        var count = 0;
+        $("#addbutton").click(function () {
+            // $("#addbutton").hide();
+
+            if (count == 0) {
+                $("#showactionresult").empty();
+                $("#myForm").show(500);
+                $("#addbutton").val('Hide');
+                count++;
+            } else {
+                count = 0;
+                $("#addbutton").val('Add +');
+                $("#myForm").hide(1000);
+            }
+
+        });
+    </script>
+    
+        <script src="/Content/plugins/InputMask/jquery.inputmask.bundle.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                $("#CheckTime").inputmask({ mask: "99:99" });
+
+                $("#CheckDate").pickadate({
+                    today: '',
+                    selectYears: true,
+                    selectMonths: true,
+                    clear: 'Clear selection',
+                    close: 'Cancel',
+                    //  format: 'dd/mm/yyyy',
+                    formatSubmit: 'yyyy/MM/dd'
+                });
+
+
+                jQuery.validator.addMethod("time", function (value, element) {
+                    return this.optional(element) || /^([01][0-9])|(2[0123]):([0-5])([0-9])$/.test(value);
+                }, "Please enter a valid time, between 00:00 and 23:59");
+
+                jQuery.validator.addMethod("numbersonly", function (value, element) {
+                    return this.optional(element) || /^[0-9]+$/i.test(value);
+                }, "Please input only Quantity value in numbers. ");
+
+
+                $("#myForm").validate({
+                    rules: {
+                        EmpId: {
+                            required: true
+                        },
+                        CheckTime: {
+                            required: true,
+                            time: true
+                        },
+                        FoodItemCostId: {
+                            required: true
+                        },
+                        ItemQuantity: {
+                            required: true,
+                            numbersonly: true
+                        },
+                        CheckDate: {
+                            required: true
+                        }
+                    },
+                    messages: {
+                        EmpId: {
+                            required: "Please select an employee Id"
+                        },
+                        CheckTime: {
+                            required: "Please Provide A Valid Time"
+                        },
+                        FoodItemCostId: {
+                            required: "Please Select A Food Item"
+                        },
+                        ItemQuantity: {
+                            required: "Please provide item quanity."
+                        },
+                        CheckDate: {
+                            required: "Please provide a valid date."
+                        }
+
+                    }
+                });
+                //validate form 1
+                $('#btn').click(function () {
+                    if ($("#myForm").valid()) {
+                        Clear();
+                    }
+                });
+
+                getFoodItem();
+                getEmployeeId();
+            });
+            function Clear() {
+                document.getElementById("myForm").reset();
+            }
+
+            function getFoodItem() {
+                $('#FoodItemCostId').find('option')
+                    .remove()
+                    .end()
+                    .append('<option disabled selected>Select One</option>');
+                $.ajax({
+                    url: "../FoodTimeFrame/GetFoodItemCost",
+                    type: "POST",
+                    success: function (result) {
+
+                        $.each(result, function (index, value) {
+                            $('#FoodItemCostId').append('<option value="' + value.Id + '">' + value.Name + '</option>');
+                        });
+                    },
+                    error: function (err) {
+                        alert(err);
+                    }
+                });
+            }
+
+            function getEmployeeId() {
+                $('#EmpId').find('option')
+                    .remove()
+                    .end()
+                    .append('<option disabled selected>Select One</option>');
+                $.ajax({
+                    url: "../EmployeeCafeteriaTransaction/getEmployeeId",
+                    type: "POST",
+                    success: function (result) {
+
+                        $.each(result, function (index, value) {
+                            $('#EmpId').append('<option value="' + value.Id + '">' + value.EmpId + '</option>');
+                        });
+                    },
+                    error: function (err) {
+                        alert(err);
+                    }
+                });
+            }
+
+
+            function TimeFrameSave() {
+                var foodItemCostId = $("#FoodItemCostId").val();
+                var formtime = document.getElementById("StartTime").value;
+                var totime = document.getElementById("EndTime").value;
+                var fromAm = $('input[name=FromAmPm]:checked').val();
+                var toAm = $('input[name=ToAmPm]:checked').val();
+
+                debugger;
+                var params = { FoodItemCostId: foodItemCostId, StartTime: formtime, EndTime: totime };
+
+                $.ajax({
+                    url: "../FoodTimeFrame/Save",
+                    data: params,
+                    type: "POST",
+                    success: function (result) {
+                        swal("Good job!", "Room Assigned Success!", "success");
+                        Clear();
+                    },
+                    error: function (err) {
+                        swal("Oops...", "Something went wrong!", "error");
+                    }
+                });
+            }
+        </script>
+    </body>
+</html>

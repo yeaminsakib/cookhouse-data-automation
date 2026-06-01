@@ -1,0 +1,30 @@
+{
+  "login_url": "http://202.84.45.1:50765/",
+  "target_url": "http://202.84.45.1:50765/EmployeeCafeteriaTransaction/Save",
+  "username": "yeamin.islam@independent24.tv",
+  "password": "itvSakib17062@#!",
+  "headless": false,
+  "selectors": {
+    "login_username_field":    "#UserNumber",
+    "login_password_field":    "#Password",
+    "login_submit_button":     "button[type='submit']",
+    "login_success_indicator": "nav, header, .navbar",
+
+    "add_button":              "#addbutton",
+    "employee_name_input":     "#EmpId",
+    "autocomplete_dropdown":   ".ui-autocomplete, ul.ui-autocomplete",
+    "autocomplete_item":       "li.ui-menu-item",
+    "food_item_select":        "#FoodItemCostId",
+    "quantity_input":          "#ItemQuantity",
+    "check_date_input":        "#CheckDate",
+    "save_button":             "input[type='submit'].btn-info",
+    "success_indicator":       ".alert-success, .alert.alert-success, .toast-success"
+  },
+  "timeouts": {
+    "page_load":     30000,
+    "dropdown_wait": 6000,
+    "submit_wait":   12000,
+    "after_save":    2000,
+    "retry_delay":   3
+  }
+}
