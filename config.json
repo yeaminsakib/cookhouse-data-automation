@@ -1,8 +1,8 @@
 {
-  "login_url": "http://202.84.45.1:50765/",
-  "target_url": "http://202.84.45.1:50765/EmployeeCafeteriaTransaction/Save",
-  "username": "yeamin.islam@independent24.tv",
-  "password": "itvSakib17062@#!",
+  "login_url": "",
+  "target_url": "",
+  "username": "",
+  "password": "",
   "headless": false,
   "selectors": {
     "login_username_field":    "#UserNumber",
