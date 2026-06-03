@@ -901,3 +901,4 @@ RuntimeError: main thread is not in main loop
   Succeeded : 11
   Failed    : 0
 ==================================================
+2026-06-03 12:55:18,998 [CRITICAL] __main__: Import error: No module named 'pandas'
